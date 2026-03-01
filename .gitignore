@@ -1,0 +1,7 @@
+node_modules/
+.env
+keys/
+keys/*.pem
+db-data/
+npm-debug.log*
+*.log
